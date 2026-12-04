@@ -1,0 +1,1 @@
+Charakterwerte im Dokumentfluss, Desktop zweispaltig, mobil untereinander. Navigation, Fähigkeitenleiste und XP ohne sticky/fixed Überlagerung. Vollbildpanels bleiben exklusiv.
