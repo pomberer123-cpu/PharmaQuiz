@@ -1,0 +1,2 @@
+Academia 13.0
+Einheitliches UI; Kampffokus in Solo und Multiplayer, Vorlesen (Browser-Sprachausgabe), Solo-Beutefenster mit Vergleich, Anlegen, Einlagern, geschütztem Zerlegen und Materialverbesserung, Talenthinweis, Schnellfortsetzung. Keine Änderungen an Multiplayer-Kampfregeln. Offene Roadmap: Host/Beamer, permanente Akademie, weitere Dungeonmechaniken, automatische Komfortfunktionen, vollständige Tests.

@@ -1,0 +1,1 @@
+13.1: Solo Akademie mit lokalen Sammlungen und Fehlerbibliothek, optionale automatische Heilung und geschützte Beuteregeln, Elitebelohnung und Routenvorschau; separate lesende Beameransicht ohne Namen oder Host-Token, Host-Fortschritt. Keine vollständige Engine-Neufassung.

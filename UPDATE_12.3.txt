@@ -1,0 +1,1 @@
+Volksschule als eigener Junior-Modus und Fragenbereich im Solo-RPG, Roguelite und Live-RPG. 240 deduplizierte Fragen nach Schulstufe und Fach. RPG-Regeln bleiben unverändert. Live-Zeitlimit wird bei Auswahl auf unbegrenzt gesetzt.

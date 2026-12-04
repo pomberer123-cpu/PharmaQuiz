@@ -1,0 +1,1 @@
+12.4: Fokus-Kampfansicht für Solo und Multiplayer-Spieler. Kompakte Gegnerdarstellung, Fähigkeiten vor Antworten, zweispaltige kurze Antworten, lange Antworten mobil einspaltig, Zusatzinfos einklappbar, Werkstatt und Protokoll im Charaktertab. Keine Änderung der Kampfregeln. Syntax geprüft; Browser- und Gerätetests offen.
