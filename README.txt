@@ -35,3 +35,9 @@ Lokaler API-Test bestanden: klassisches Spiel mit zwei Spielern bis zum Ende, Pa
 6.8: Illustrierte SVG-Dungeonräume (Händlerstand, Lagerfeuer, Kampf, Elite, Relikt, Ereignis, Arena, Geheimkammer). Keine Änderung der Spielregeln.
 
 6.9: Gegner bleiben bis zum Sieg, Routen zwischen Siegen; neun Ausrüstungsslots im Solo und Multiplayer; sprachliche Korrekturen. Feste Fragezahl begrenzt weiterhin den Dungeon.
+
+9.1: XP-Leiste, Stufenaufstiegs- und Beuteanimationen in Solo-RPG und Multiplayer. Syntax geprüft; Browser- und Multiplayer-Laufzeittest für diese Änderung offen.
+
+9.2: Fünf feste Händlerangebote pro Besuch, gezielter Kauf, Vergleich und ausverkaufte Angebote. Normalisierte Fragetexte werden bei der Auswahl dedupliziert. Syntax und isolierte Serverfunktionen getestet; kein vollständiger Browsertest.
+
+9.3: 158 neue Fragen in 16 Fächern; drei Talentzweige pro Klasse mit 12 Knoten, 21 investierbaren Rängen, Voraussetzungen, aktiven Fähigkeiten und Abschlusstalenten. Bestehende Talente bleiben erhalten. Neue Zweige teilen sich das Talentpunktebudget.
