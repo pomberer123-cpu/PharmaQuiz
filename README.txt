@@ -41,3 +41,5 @@ Lokaler API-Test bestanden: klassisches Spiel mit zwei Spielern bis zum Ende, Pa
 9.2: Fünf feste Händlerangebote pro Besuch, gezielter Kauf, Vergleich und ausverkaufte Angebote. Normalisierte Fragetexte werden bei der Auswahl dedupliziert. Syntax und isolierte Serverfunktionen getestet; kein vollständiger Browsertest.
 
 9.3: 158 neue Fragen in 16 Fächern; drei Talentzweige pro Klasse mit 12 Knoten, 21 investierbaren Rängen, Voraussetzungen, aktiven Fähigkeiten und Abschlusstalenten. Bestehende Talente bleiben erhalten. Neue Zweige teilen sich das Talentpunktebudget.
+
+9.4: Themenbezogene Beute aus den Fragen des Durchlaufs, 8 Affixarten, 0–5 verschiedene Affixe nach Seltenheit. Starttalentpunkt und Talentvergabe während Fragen; Solo-Talente auch auf Karte und in Sonderräumen. Syntax und 600 Affixwürfe getestet; kein vollständiger Browser-/Multiplayer-Test. Alte Items bleiben unverändert.
