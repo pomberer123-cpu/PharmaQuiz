@@ -23,3 +23,13 @@ Lokaler API-Test bestanden: klassisches Spiel mit zwei Spielern bis zum Ende, Pa
 6.3: Freiwillige Dungeon-PvP-Einladungen, Blutmond, Geheimkammer, Duellablauf mit 120 Sekunden Frist. Keine Turniere oder Kopfgelder.
 
 6.4: Rauminterner Spielermarkt mit Goldtransfers, zwei persönliche Quests, PvP-Siege/Niederlagen und Kopfgeld für Siegesserien. Keine dauerhafte Datenbank. Markt und Quests nur in der Dungeonpause. Noch kein Abschluss der gesamten Roadmap.
+
+6.5: Interaktive Dungeonkarte mit echten Raumangeboten, verbundenen Knoten, Ebenenanzeige und Routenverlauf. Unbekannte Zukunftsräume werden nicht als echte Angebote ausgegeben. Bestehende Spielregeln unverändert.
+
+6.6: Einheitliches Akademie-Design aller vier Seiten; lokale CSS-Texturen und SVG-Wappen, keine neuen externen Assets. Spielregeln unverändert.
+
+6.7: Spielbereiche als Tabs, Charakter-HUD, responsive Antwortfelder und Formulare. Keine Änderung der Spielregeln.
+
+6.7: Charakter-HUD, Spielbereich-Tabs im Live-Spiel und Solo-RPG, kompaktere Quizansicht und Touch-Layout. Keine neuen Spielregeln.
+
+6.8: Illustrierte SVG-Dungeonräume (Händlerstand, Lagerfeuer, Kampf, Elite, Relikt, Ereignis, Arena, Geheimkammer). Keine Änderung der Spielregeln.
