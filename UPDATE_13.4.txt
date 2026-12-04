@@ -1,0 +1,1 @@
+Vollbreite RPG-Registerkarten, separater Solo-Dungeon und Multiplayer-Talentbereich. Normale/Elite-Gegner bevorzugen leichtere/schwerere verbleibende Fragen; vorhandene Schwierigkeit oder heuristische Einstufung bei test-Fragen. Keine Änderung der Bossfragen. Keine Garantie bei einheitlichem Fragenpool.
