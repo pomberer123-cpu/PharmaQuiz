@@ -33,3 +33,5 @@ Lokaler API-Test bestanden: klassisches Spiel mit zwei Spielern bis zum Ende, Pa
 6.7: Charakter-HUD, Spielbereich-Tabs im Live-Spiel und Solo-RPG, kompaktere Quizansicht und Touch-Layout. Keine neuen Spielregeln.
 
 6.8: Illustrierte SVG-Dungeonräume (Händlerstand, Lagerfeuer, Kampf, Elite, Relikt, Ereignis, Arena, Geheimkammer). Keine Änderung der Spielregeln.
+
+6.9: Gegner bleiben bis zum Sieg, Routen zwischen Siegen; neun Ausrüstungsslots im Solo und Multiplayer; sprachliche Korrekturen. Feste Fragezahl begrenzt weiterhin den Dungeon.
