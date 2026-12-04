@@ -1,0 +1,1 @@
+11.2: Panelzustand bleibt bei Neurendering erhalten; Charaktertab bleibt bei Phasenwechsel aktiv. Neue Karten, Navigation, Ausrüstungsslots und mobile Zweispaltenansicht. Keine Änderung der Kampfregeln.

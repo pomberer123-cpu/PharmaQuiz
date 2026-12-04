@@ -1,0 +1,1 @@
+11.7: Ausrüstungsvergleich, gewichtete Auto-Ausrüstung, Favoriten, Sperren, Charakterleistenoptionen, Fähigkeitenschnellzugriff, optionale synthetische Beute- und Leveltöne. Vergleich ohne dynamische Setboni. Lautstärke standardmäßig 0.

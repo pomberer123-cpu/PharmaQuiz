@@ -1,0 +1,1 @@
+11.5: mobile bottom navigation, sticky desktop navigation, topic bulk selection, answer letters, character shortcuts, focus and touch improvements. No combat changes. Syntax checked; browser not tested.

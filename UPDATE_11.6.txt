@@ -1,0 +1,1 @@
+11.6: inventory search and equipped filter, sale confirmation, persistent display preferences, compact scenes, reduced motion, larger questions, solo equipped state and answer feedback. Existing palette and game rules preserved.

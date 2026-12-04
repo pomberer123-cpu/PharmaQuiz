@@ -1,0 +1,1 @@
+12.0: Solo: Rückkauf (20 Einträge), geschützter Sammelverkauf gewöhnlicher Beute, Talentreset, JSON-Export, Händler-Aufwertung, Kampfprotokoll, Q/W/E-Tastenkürzel. Multiplayer-Regeln unverändert. Kein Import, keine neuen Klassenressourcen.

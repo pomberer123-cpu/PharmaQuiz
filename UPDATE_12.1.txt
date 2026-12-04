@@ -1,0 +1,1 @@
+12.1: Solo-Inventar sortieren, Mindestseltenheit (geschützte Items bleiben sichtbar), bis zu fünf Ausrüstungsprofile, Schild- und Präzisionsangriff korrigiert, Item-ID-Migration verbessert. Profile speichern keine Talente. Multiplayer unverändert. Syntaxprüfung, keine Browserprüfung.
