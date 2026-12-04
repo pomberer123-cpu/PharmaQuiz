@@ -1,0 +1,1 @@
+Academia 13.5: Zwei nebeneinanderliegende Versionsschaltflächen auf Start- und Juniorseite. Junior-Karte aus normaler Spielmodusauswahl entfernt. Volksschul-Fragenbereiche und Junior-RPG unverändert. Cache pq135. Kein Browsertest.

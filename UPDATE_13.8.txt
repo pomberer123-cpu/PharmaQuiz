@@ -1,0 +1,1 @@
+Inventarsuche und Filter, Setbonus-Vorschau, Talentränge und Voraussetzungen, Fähigkeitenerklärung. Keine Änderung der Kampfregeln. Syntaxprüfung, keine vollständigen Browsertests.

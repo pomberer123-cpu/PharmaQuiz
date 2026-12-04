@@ -1,0 +1,1 @@
+13.7: Klarere Navigation, sichtbare aktive Registerkarte, Rückkehr zum Kampf in separaten Ansichten, eindeutige Vollbild-Links, kontextuelle Hilfetexte, größere Touch-Ziele, reduzierte Animationen bei Systemeinstellung. Keine Änderungen an Kampfregeln.

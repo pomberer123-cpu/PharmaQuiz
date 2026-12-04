@@ -1,0 +1,1 @@
+Vollbild-Detailansichten für Charakter, Talente, Werkstatt und Kampfprotokoll sowie Multiplayer-Inventar, Log und Dungeon-Details. Zurück-Schaltfläche und Escape. Keine Kampfregeländerungen. Syntaxprüfung, keine Browserprüfung.
