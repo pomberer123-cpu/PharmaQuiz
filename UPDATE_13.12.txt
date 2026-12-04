@@ -1,0 +1,1 @@
+13.12: Zentrierter Spielbereich ohne reservierte Statistikspalte. Charakterwerte standardmäßig geschlossen; schwebender, scrollbar begrenzter Inhalt mit Schließen und Escape. Keine Kampfänderungen. Syntaxprüfung, kein visueller Browsertest.
