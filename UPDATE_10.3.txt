@@ -1,0 +1,1 @@
+Live-Charakterwerte: Desktop links fixiert, kleine Displays einklappbar. Basisangriff ohne situative Multiplikatoren. Multiplayer nutzt Serverwerte, Solo die bestehenden Kampfformeln. Syntax geprüft; kein Browser-End-to-End-Test.

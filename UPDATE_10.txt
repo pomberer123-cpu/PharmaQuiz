@@ -1,0 +1,5 @@
+Version 10.0
+Thematische Gegner und Bosse (erstes Fragenfach bestimmt Welt), thematische Sets 2/4/6, vier legendäre Effekte, vier seedbasierte Modifikatoren. Solo und Multiplayer. Alte Gegenstände behalten Werte; thematische Sets nur für Gegenstände mit topic.
+Tests: Syntax aller JS und Inline-Skripte, acht isolierte Regeltests, ZIP. Kein vollständiger Browser- oder Multiplayer-Durchlauf.
+Nicht umgesetzt: Sockel, Verzauberungen, Affix-Neuwurf, Basis-Ausbau, zusätzliche Endgame-Modi, Ressourcenrotation, Statussystem, Sound, vollständige neue Umgebungen und weitere QoL-Vorschläge.
+Windows: ZIP entpacken, alle Dateien im Repository ersetzen, Railway neu deployen. Lokal mit Node 22: node server.js, localhost:8080.

@@ -1,0 +1,2 @@
+10.1 – Dungeon Environments
+13 SVG-Szenentypen, fünf thematische Varianten und Archiv-Fallback. Sonderraumaktionen unverändert. Chromium: Solo-Start, erzwungene Karten- und Händleransicht, alle 13 SVG-Renderer ohne JS-Fehler. Keine vollständigen Multiplayer- oder Kampagnen-Tests. Keine frei begehbare Welt.

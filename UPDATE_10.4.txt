@@ -1,0 +1,1 @@
+Mobile Layout: kompakte Charakterleiste, einspaltige Antworten und Händler, größere Touchflächen, kompaktere Dungeonkarte. Fehlende CSS-Einbindung der Charakterleiste korrigiert. Keine Änderung der Spielregeln.

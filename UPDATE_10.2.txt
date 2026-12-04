@@ -1,0 +1,1 @@
+Talentboni in Solo-HUD sichtbar; LP-Zuwachs sofort; Heilungstalente wirken für alle Klassen; Aktivierungsstatus und Kampfrückmeldung; Solo-Klassenabklingzeit korrigiert. Syntax geprüft. Kein vollständiger Browser-/Multiplayer-Test.
