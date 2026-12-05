@@ -1,4 +1,4 @@
-Academia 1.0 Official – Release
+Academia 1.0 – Release Candidate 1
 
 Installation: Alle Dateien aus der ZIP ins GitHub-Repository übernehmen. Railway baut den Dockerfile automatisch. Lokal: node server.js, dann http://localhost:3000. Healthcheck: /health.
 

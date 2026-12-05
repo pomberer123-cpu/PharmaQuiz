@@ -1,0 +1,6 @@
+0.91 – Development build, not full release.
+Academia: playable five-chapter quiz campaign (7 questions each, 5 correct to unlock next), local progress and completion title.
+Junior: SVG village reflecting building levels, local per-subject attempts/correct totals, explanation speech, removed direct community/teacher/library links and global social toolbar. Not an age gate.
+Battlefields: clickable region navigation, region damage modifiers, boss second phase damage reduction, effective damage display, bounded offline progression across stages, region resource production offline.
+Privacy: technical information page, not legal certification.
+Tests: external and embedded JS syntax; release-check.cjs regression tests. No browser, load, security, legal or long-term balancing certification.

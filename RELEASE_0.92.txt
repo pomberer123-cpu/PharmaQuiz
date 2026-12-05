@@ -1,0 +1,1 @@
+0.92: Five persistent legendary quests, one-time glory rewards and four titles. Existing save keys unchanged. Node syntax and progression unit tests passed. No browser or multiplayer load test. Other roadmap items remain open.

@@ -1,0 +1,4 @@
+0.90 Foundation – Zwischenversion, kein Full Release.
+Battlefields: Offline-Ausrüstungsboni, Aufstieg am Gebietslimit, ganzzahlige Gebietsauswahl, Inventarvalidierung, zusätzliche Affixe, drei legendäre Effekte, 2er-Setbonus und Schmiede bis Stufe 10.
+Tests: node release-check.cjs; node --check für externe JS-Dateien.
+Offen: vollständige P0/P1/P2-Liste aus der Releaseplanung, insbesondere Fragenprüfung, Datenschutz, externe Backups, Browser-/Lasttests, Multiplayer, Junior und Academia-Kernmechaniken, Langzeitbalancing. Keine Freigabe als 1.0.
