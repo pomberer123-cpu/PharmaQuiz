@@ -1,0 +1,1 @@
+Offizielle Versionslinie nach 15.0. Feature-Freeze, Offline-Cache aktualisiert, ungültige API-Anfragen abgefangen. Siehe RELEASE_TESTS.txt für tatsächliche Prüfungen und Grenzen.

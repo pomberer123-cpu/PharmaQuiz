@@ -1,0 +1,1 @@
+14.3: Fachstatistik für neue Solo-RPG-Antworten, Bossankündigung, Verbindungsstatus mit bestehendem Polling, Netzwerk-Timeout, Fokus und Fortschrittsbeschriftung, Offline-Fallback. Alte CSS-Regeln und vollständige Symbolmigration bleiben offen. Keine vollständigen Browser- oder Spieltests durchgeführt.

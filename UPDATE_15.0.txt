@@ -1,0 +1,1 @@
+15.0: Release-Paket, Asset-Routing für refinement.css/js repariert, gemeinsame Bedienregeln, Fähigkeitshinweise, Offline-Status und Cache, aktualisierte Anleitung. Keine Änderung der Kampfregeln. Siehe RELEASE_TESTS.txt für tatsächliche Prüfungen.

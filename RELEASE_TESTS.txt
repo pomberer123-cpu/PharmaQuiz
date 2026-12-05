@@ -1,0 +1,40 @@
+All external JS syntax passed
+25 HTTP endpoints passed
+Classic multiplayer: create, two joins, duplicate name rejected, 3 rounds, duplicate answers rejected, end passed
+RPG room start and first answer passed
+
+Chromium direct HTML, simulated storage (not live browser networking):
+scripts 24
+320 / overflow False
+320 /junior.html overflow False
+320 /solo-rpg.html overflow False
+320 /solo.html overflow False
+320 /updates.html overflow False
+390 / overflow False
+390 /junior.html overflow False
+390 /solo-rpg.html overflow False
+390 /solo.html overflow False
+390 /updates.html overflow False
+768 / overflow False
+768 /junior.html overflow False
+768 /solo-rpg.html overflow False
+768 /solo.html overflow False
+768 /updates.html overflow False
+1024 / overflow False
+1024 /junior.html overflow False
+1024 /solo-rpg.html overflow False
+1024 /solo.html overflow False
+1024 /updates.html overflow False
+1440 / overflow False
+1440 /junior.html overflow False
+1440 /solo-rpg.html overflow False
+1440 /solo.html overflow False
+1440 /updates.html overflow False
+1920 / overflow False
+1920 /junior.html overflow False
+1920 /solo-rpg.html overflow False
+1920 /solo.html overflow False
+1920 /updates.html overflow False
+errors []
+
+Not verified: full RPG runs, live browser multiplayer, actual PWA installation/offline, load test, full CSS consolidation and icon unification.

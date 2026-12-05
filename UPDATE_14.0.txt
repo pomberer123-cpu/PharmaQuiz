@@ -1,0 +1,1 @@
+14.0: Shared interface stylesheet, compact expandable comparisons, corrected inventory markup, responsive navigation and focus styles. Existing gameplay unchanged. Browser previews via set_content; live multiplayer not tested.
