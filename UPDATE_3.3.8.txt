@@ -1,0 +1,7 @@
+3.3.2: globale Schnellleiste, Suche, Favoriten, Freundesaktivität (45 Sekunden), Anfragenzähler, Kontrast und Schriftgröße.
+3.3.3: öffentliche Lobbys als Opt-in, Liste im Dashboard. Keine dauerhaften Gruppen, Hostwechsel oder QR-Codes.
+3.3.4: keine neue Kampfmechanik; bestehender Kampf bleibt erhalten.
+3.3.5: Solo-Händler: einmalige Waffenverzauberung und Edelsteinbonus. Kein globales Auktionshaus.
+3.3.6: Dashboard mit lokalen Statistiken und Direktlinks.
+3.3.7: Lernfehlerarchiv für neue Lernstudio-Antworten, Prüfungstermin.
+3.3.8: Syntaxprüfung; keine umfassenden Browser-, Sicherheits- oder Mehrbenutzertests. Weitere Roadmap-Funktionen nicht umgesetzt.

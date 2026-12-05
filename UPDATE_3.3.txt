@@ -1,0 +1,4 @@
+3.0.2: Syntaxprüfung und isolierte Ascension-API-Tests. Keine vollständige Fertigstellung der offenen 3.0-Funktionen.
+3.1: Abschaltbare Antwortanimation, Kontrast. Keine Klassenanimationen, Soundeffekte oder Beuteanimationen.
+3.2: Acht ausbaubare Räume als Navigation; Ausbau ist kosmetischer Fortschritt, keine Raummechaniken.
+3.3: Serverseitige Endlos-, Hardcore- und Wochenquiz-Prüfung, Prestige, Boss-Fortschrittszähler. Keine vollständigen RPG-Raids, Sets, saisonalen Ranglisten oder New Game Plus. Keine Browser- oder Mehrbenutzertests.

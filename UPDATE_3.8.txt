@@ -1,0 +1,4 @@
+3.6: Klassenressourcen und Elementarzauber im Solo-RPG (nicht Junior).
+3.7: Vier ausbaubare Dorfgebäude und fünf Sticker; lokale Fortschrittsspeicherung.
+3.8: Holz, Seelen, Blutkristalle, Embleme; sieben neue Truppentypen, Sägewerk, Transzendenz.
+Grundversionen: keine vollständigen Questketten, Beschwörungen, Elternbereich, Geschichten, Housing-Grafik oder fünf Prestige-Ebenen. Keine Browser- oder Balancingtests.

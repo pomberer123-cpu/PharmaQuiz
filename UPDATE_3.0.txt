@@ -1,0 +1,3 @@
+3.0 – Teilstand der Definitive Edition
+Neu: gruppierte Navigation, Administratorstatus (/admin.html; ACADEMIA_ADMINS), tägliche lokale JSON-Sicherungen (14 Tage, auf bestehendem Volume), Rate-Limits für sensible Kontoaktionen, korrigierte Health-Version.
+Nicht fertig: E-Mail-Verifizierung und Passwortreset (Maildienst erforderlich), Datenbankmigration, externe Backups, vollständige Übersetzung, umfassende Browser-/Last-/Sicherheitstests, alle zuvor offenen Spiel-, Lern-, Community- und Sozialfunktionen. Keine vollständige Definitive Edition. Lokale Backups schützen nicht vor Volume-Verlust. Vor Deployment extern sichern.

@@ -1,0 +1,2 @@
+3.0.1 – Antwortfeedback
+Deutliche Ergebnisanzeigen in den genannten Lern- und Spielmodi. Prüfungen und kompetitive Duelle bleiben unverändert, damit Lösungen nicht vorzeitig sichtbar werden. Die offenen Funktionen aus UPDATE_3.0.txt bleiben offen. Keine vollständige Definitive Edition.
