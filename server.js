@@ -1,3 +1,5 @@
+// One-time global reset, before any database is loaded.
+(function(){const fs=require('fs'),path=require('path');const dir=process.env.ACADEMIA_DATA_DIR||'/tmp/academia-data';fs.mkdirSync(dir,{recursive:true,mode:0o700});const marker=path.join(dir,'.global-reset-20261206-v1');if(fs.existsSync(marker))return;for(const name of ['accounts.json','teaching.json','community.json']){for(const suffix of ['', '.tmp'])fs.rmSync(path.join(dir,name+suffix),{force:true});}fs.rmSync(path.join(dir,'backups'),{recursive:true,force:true});fs.writeFileSync(marker,'completed\n',{flag:'wx',mode:0o600});console.log('Academia global reset completed');})();
 require('./backup');
 const teaching=require('./teaching');
 const community=require('./community');
