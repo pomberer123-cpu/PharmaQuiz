@@ -1,0 +1,2 @@
+2.2: Accountgebundene Tages-/Wochenaufgaben, Tagesfrage, Login-Serie bei Besuch der Aktivitäten, Community-Wissensboss (50 richtige Antworten pro UTC-Tag), saisonale Überschrift, Marken.
+2.3: Freischaltbare Rahmen und Banner, Symbolauswahl, Profilbeschreibung, Sichtbarkeit der Statistik in Freundesansicht. Keine Bild-Uploads, keine globalen Themes oder RPG-Charakterkosmetik. Keine vollständigen Browser-Tests. Bestehendes Datenvolume erforderlich.
