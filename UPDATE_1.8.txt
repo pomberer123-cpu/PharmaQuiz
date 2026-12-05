@@ -1,0 +1,1 @@
+1.8: E-Mail-Anmeldung (unverifiziert), Freundschaften, private Profilansicht, Raumeinladungen und asynchrone Wissensduelle.
