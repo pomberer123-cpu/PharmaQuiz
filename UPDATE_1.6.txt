@@ -1,0 +1,1 @@
+Platform Refinement: gemeinsame Bereichsnavigation auf Plattformseiten, mobile Eingaben, Cloud-Konflikthinweise, korrigierte Community-Asset-Auslieferung, Cache-Version, JSON-Validierung, Sicherheitsheader und Bereinigung abgelaufener Login-Limits. Keine Datenbankmigration. Vollständige Browser-, Last- und Sicherheitstests ausstehend.

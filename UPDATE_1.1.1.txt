@@ -1,0 +1,1 @@
+Hauptmenü: explizite Grid-Spalten, kompakte Karten, zentriertes A-Logo, Konto und Fragenbibliothek. Cache-Version aktualisiert. Keine Änderung der Kampfregeln.
